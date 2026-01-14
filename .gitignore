@@ -1,0 +1,9 @@
+token.json
+client_secrets.json
+cookies.txt
+drive_index.db
+__pycache__/
+*.mp4
+my_secret_file.txt
+restored_file.txt
+service_account.json
